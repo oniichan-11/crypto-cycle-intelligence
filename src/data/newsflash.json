@@ -1,8 +1,102 @@
 {
   "listUrl": "https://x.com/i/lists/1720474207320969516",
   "listName": "Crypto Twitter Alpha",
-  "lastCapturedAt": "2026-10-10T09:04:19Z",
+  "lastCapturedAt": "2026-12-30T09:38:54Z",
   "entries": [
+    {
+      "id": "2026-12-30-tao-suspected-exploit",
+      "capturedAt": "2026-12-30T09:38:54Z",
+      "tickers": ["TAO"],
+      "theme": "Notable claim — unverified",
+      "summary": "@leeky_k_crypt, citing Lookonchain, reported a suspected hacker dumping TAO: first 55,734 mostly wrapped TAO for ~$7.9M, then an update to 7,871 ETH (~$12M) with wrapped TAO on Ethereum down 77%, TAO down 9.6%, Bittensor reportedly not producing blocks, and Upbit and Bithumb pausing TAO transfers. Checked against news coverage this pass: several outlets report the same sales, the halted chain and the exchange pauses, but the cause was still unconfirmed and one outlet found no Bittensor statement as of 06:55 UTC on Dec 30. Total-loss figures conflict between outlets. Developing story: treat 'hack' as suspected, and note that wrapped TAO and native TAO are pricing very differently.",
+      "sources": [
+        {"handle": "@leeky_k_crypt", "url": "https://x.com/leeky_k_crypt/status/2138180818572828791"},
+        {"handle": "@leeky_k_crypt", "url": "https://x.com/leeky_k_crypt/status/2138156881982177327"}
+      ]
+    },
+    {
+      "id": "2026-12-30-cftc-stock-perps-stayed",
+      "capturedAt": "2026-12-30T09:38:54Z",
+      "tickers": [],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "@harleyfoote_ (quoting @DegenerateNews) flagged a US judge blocking the CFTC's approval of stock perpetuals on Kalshi, Bitnomial and Coinbase, and read it as a sign of wider mid-term regulatory risk. The ruling itself checks out in news coverage: on Dec 29 Judge Lorna Schofield (SDNY) stayed the CFTC's Nov 3 approvals, finding the contracts are likely security-based swaps under the SEC, with seven days to comply. It is a preliminary ruling, not a final one. It covers single-stock perps at those three venues only. Whether it helps offshore/on-chain perp venues such as Hyperliquid or invites scrutiny of them is argued both ways and is opinion, not fact.",
+      "sources": [
+        {"handle": "@harleyfoote_", "url": "https://x.com/harleyfoote_/status/2137982345026453670"}
+      ]
+    },
+    {
+      "id": "2026-12-30-zec-hinoki-quantum",
+      "capturedAt": "2026-12-30T09:38:54Z",
+      "tickers": ["ZEC"],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "@EzMoneyGems (amplifying @WatcherGuru) says Zcash is going quantum-safe via the Hinoki upgrade in January, with no need for users to move funds. News coverage confirms the plan: Hinoki is targeted for the NU9 network upgrade in January 2027 and brings quantum-resistant proofs to the Ironwood shielded pool (~26% of supply). The 'fully quantum-resistant' wording overstates it: the no-migration point applies to funds already in Ironwood, coins in ordinary transparent wallets are not automatically protected, and January is a target with no activation date set. Continues the privacy-coin thread here; weigh against the earlier @DeFi_Dad usability critique.",
+      "sources": [
+        {"handle": "@EzMoneyGems", "url": "https://x.com/EzMoneyGems/status/2137989152763220400"}
+      ]
+    },
+    {
+      "id": "2026-12-30-zec-long-short-split",
+      "capturedAt": "2026-12-30T09:38:54Z",
+      "tickers": ["ZEC"],
+      "theme": "Chart setup",
+      "summary": "ZEC was the most-mentioned ticker in this pass, and the list is split on it. Bull side: @ColdBloodShill says the daily is set to show its strongest momentum in 3 months, on top of a weekly level that has bounced consistently for 2 years. Bear side: @trader1sz is running a macro swing short, wants one more squeeze up to add his final allocation, then expects the dump to resume. Both are chart reads from accounts with open positions or a stated bias, and neither post gives a hard invalidation level in its text (the charts were not read).",
+      "sources": [
+        {"handle": "@ColdBloodShill", "url": "https://x.com/ColdBloodShill/status/2137951043963048002"},
+        {"handle": "@trader1sz", "url": "https://x.com/trader1sz/status/2137918968883019869"}
+      ]
+    },
+    {
+      "id": "2026-12-30-hype-short-thesis",
+      "capturedAt": "2026-12-30T09:38:54Z",
+      "tickers": ["HYPE"],
+      "theme": "Chart setup",
+      "summary": "@trader1sz, who says he exited HYPE longs near the top, is now short and adding: HYPE/USD has lost its weekly trendline, HYPE/BTC is starting to break down, and he is looking for lows around $50 with invalidation on a reclaim of the trendline. He also claims large HYPE holders have been unstaking this past week, which is checkable on-chain but was not checked here. He frames it as a rotation lower before a bottom, not a long-term bear call. A direct counterweight to the bullish HYPE fundamentals entries already in this feed.",
+      "sources": [
+        {"handle": "@trader1sz", "url": "https://x.com/trader1sz/status/2137971382449226155"},
+        {"handle": "@trader1sz", "url": "https://x.com/trader1sz/status/2137881186647093298"},
+        {"handle": "@trader1sz", "url": "https://x.com/trader1sz/status/2137916428464579035"}
+      ]
+    },
+    {
+      "id": "2026-12-30-btc-options-implied-odds",
+      "capturedAt": "2026-12-30T09:38:54Z",
+      "tickers": ["BTC"],
+      "theme": "Notable claim — unverified",
+      "summary": "@level941 says he used live options prices to estimate the odds of BTC touching each level by Dec 31, 2027: $40K 3 in 4, $30K 1 in 2, $20K 1 in 4, $80K 1 in 4. He names a weekly close below $40,782 as the trigger for $30K. More useful than a naked target because it is a distribution with a stated source, but the working is not shown and was not reproduced here. Options-implied odds also reflect hedging demand, so they are not the same as real-world probabilities.",
+      "sources": [
+        {"handle": "@level941", "url": "https://x.com/level941/status/2138011701777739907"}
+      ]
+    },
+    {
+      "id": "2026-12-30-btc-coinbase-premium-negative",
+      "capturedAt": "2026-12-30T09:38:54Z",
+      "tickers": ["BTC"],
+      "theme": "Notable claim — unverified",
+      "summary": "@CryptoGodJohn notes BTC has traded nearly all of 2026 at a negative Coinbase premium, reads that as heavy institutional selling all year, and says the premium needs to return for positive momentum in 2027 (487 likes, among the most-engaged market posts in this pass). The premium is measurable but was not independently checked here, and attributing it to institutions specifically is his inference. Worth weighing against this dashboard's own netflow signal.",
+      "sources": [
+        {"handle": "@CryptoGodJohn", "url": "https://x.com/CryptoGodJohn/status/2137952889997783270"}
+      ]
+    },
+    {
+      "id": "2026-12-30-kazakhstan-btc-reserve-mining",
+      "capturedAt": "2026-12-30T09:38:54Z",
+      "tickers": ["BTC"],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "@EzMoneyGems (quoting @BitcoinMagazine) reports Kazakhstan's first strategic mining project is live, with miners getting capped-price power and handing 10% of what they mine to the state reserve. News coverage confirms the launch, announced by Deputy PM Zhaslan Madiyev on Dec 29. One correction: the 10% is taken after electricity costs, so the state's share of gross output is lower than the post implies. The amount transferred so far has not been disclosed, so this is a policy signal rather than a measurable flow.",
+      "sources": [
+        {"handle": "@EzMoneyGems", "url": "https://x.com/EzMoneyGems/status/2137944230668472428"}
+      ]
+    },
+    {
+      "id": "2026-12-30-usd3-nav-discount-arb",
+      "capturedAt": "2026-12-30T09:38:54Z",
+      "tickers": ["USD3"],
+      "theme": "Narrative continuation",
+      "summary": "@phtevenstrong closed the loop on a trade he laid out on Dec 18: 3Jane's USD3 was trading roughly 2-3% below NAV on a redemption liquidity crunch, made worse by Dec 17 PT expiries. He now reports it is up 3.6% since the 17th. Same author as the earlier STRCx yield-arb entry, and useful as a setup with a stated mechanism and a reported outcome. The return is self-reported and unverified, and the discount existed because redemptions were constrained, which was the risk being paid for.",
+      "sources": [
+        {"handle": "@phtevenstrong", "url": "https://x.com/phtevenstrong/status/2137996934849745245"}
+      ]
+    },
     {
       "id": "2026-10-10-pendle-citrini-second-order-rwa",
       "capturedAt": "2026-10-10T09:04:19Z",
