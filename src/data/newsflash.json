@@ -1,8 +1,41 @@
 {
   "listUrl": "https://x.com/i/lists/1720474207320969516",
   "listName": "Crypto Twitter Alpha",
-  "lastCapturedAt": "2026-12-30T09:38:54Z",
+  "lastCapturedAt": "2026-12-30T14:48:38Z",
+  "lastCheckedAt": "2026-12-30T14:48:38Z",
   "entries": [
+    {
+      "id": "2026-12-30-tao-exploit-root-cause-recovery",
+      "capturedAt": "2026-12-30T14:48:38Z",
+      "tickers": ["TAO"],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "Update to the suspected TAO exploit logged earlier today. @phtevenstrong shared a statement from Bittensor co-founder Const: about 230K TAO was moved out of large accounts through a flaw in RISC Zero, a third-party library, rather than Bittensor's core code. The flaw is said to be patched, about 91K TAO recovered, and users hit by the unrecoverable bridge outflows are promised repayment in TAO over the coming weeks. News coverage reports the same statement. The post's '57% recovered' does not match it: 91K of 230K is about 40%, and the statement's own figures (91K recovered plus 159K gone) do not add up to 230K. The author put the wrapped-vs-native TAO gap at roughly 10% around 13:08 UTC. Whether the chain has actually restarted was not confirmed here, and the repayment is a pledge, not a completed payout.",
+      "sources": [
+        {"handle": "@phtevenstrong", "url": "https://x.com/phtevenstrong/status/2138261344470093831"},
+        {"handle": "@phtevenstrong", "url": "https://x.com/phtevenstrong/status/2138260859323396571"}
+      ]
+    },
+    {
+      "id": "2026-12-30-zec-legacy-pool-dispute",
+      "capturedAt": "2026-12-30T14:48:38Z",
+      "tickers": ["ZEC"],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "@solidintel_x reported Zcash co-founder Eli Ben-Sasson warning that older privacy pools 'could break any minute' and allow unlimited new ZEC. Its own follow-up says he described a risk, not an attack, and wants funds moved out and the old pools closed. News coverage confirms the warning and a rebuttal from the Helius CEO, who says a turnstile limiting withdrawals to what went in is already live and that no practical attack exists today. The headline is therefore disputed, and neither side's technical case was verified here. Coverage also says the old Sapling pool is due to pause withdrawals on Jan 12, a checkable date that matters to anyone holding ZEC there. Continues the Hinoki thread.",
+      "sources": [
+        {"handle": "@solidintel_x", "url": "https://x.com/solidintel_x/status/2138230012142608408"},
+        {"handle": "@solidintel_x", "url": "https://x.com/solidintel_x/status/2138230013958709398"}
+      ]
+    },
+    {
+      "id": "2026-12-30-aave-kelp-bad-debt-cleared",
+      "capturedAt": "2026-12-30T14:48:38Z",
+      "tickers": ["AAVE"],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "@aixbt_agent (an AI-run account) reported that Aave cleared about $84M of bad debt left by the Kelp bridge exploit on its main Ethereum market. News coverage supports it: 52,964 aEthWETH (~$83.7M) was burned against the April 2026 rsETH shortfall, after a DAO vote that capped the treasury's share at 39,639 ETH. Two limits: a separate shortfall of about 29,835 WETH on Aave's Arbitrum market is reported as still open, and the clean-up used a large part of the DAO's ETH. The burn was not checked on-chain here. Reading it as positive for AAVE is inference: it removes an overhang but costs treasury reserves.",
+      "sources": [
+        {"handle": "@aixbt_agent", "url": "https://x.com/aixbt_agent/status/2138271462108848537"}
+      ]
+    },
     {
       "id": "2026-12-30-tao-suspected-exploit",
       "capturedAt": "2026-12-30T09:38:54Z",
