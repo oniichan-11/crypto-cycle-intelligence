@@ -1,9 +1,40 @@
 {
   "listUrl": "https://x.com/i/lists/1720474207320969516",
   "listName": "Crypto Twitter Alpha",
-  "lastCapturedAt": "2026-12-30T16:13:50Z",
-  "lastCheckedAt": "2026-12-30T16:13:50Z",
+  "lastCapturedAt": "2027-01-01T04:05:29Z",
+  "lastCheckedAt": "2027-01-01T04:05:29Z",
   "entries": [
+    {
+      "id": "2027-01-01-vvv-venice-300m-run-rate",
+      "capturedAt": "2027-01-01T04:05:29Z",
+      "tickers": ["VVV"],
+      "theme": "Notable claim — unverified",
+      "summary": "Follow-up to the Dec 30 Venice entry. Venice founder Erik Voorhees said on Dec 31 that Venice 'just crossed $300m annualized revenue'; @Hustlepedia quoted it and said $100M was added in a month. That is growth in annualized run rate, not $100M of revenue collected. The only coverage found relays the founder's post and puts the previous $200M figure in late November; no independent confirmation was found. A Venice executive had put November sales at $15-17M, about $180-204M annualized, so $300M implies roughly $25M a month. VVV holders have no claim on that revenue, which reaches the token only through burns set by company policy. 'Greatly undervalued' is the author's opinion.",
+      "sources": [
+        {"handle": "@Hustlepedia", "url": "https://x.com/Hustlepedia/status/2138755789233770510"}
+      ]
+    },
+    {
+      "id": "2027-01-01-tao-founder-compensation-cost",
+      "capturedAt": "2027-01-01T04:05:29Z",
+      "tickers": ["TAO"],
+      "theme": "Notable claim — unverified",
+      "summary": "Continues the TAO exploit thread. @chosengoof, whose bio lists Bittensor, says the founder 'gave up 2/3rds of his net worth' to compensate five wallets hacked for $40M. News coverage confirms that co-founder Const pledged to personally repay affected users in TAO over the coming weeks, with loss estimates of about $36-39M. The net-worth share and the five-wallet count were not confirmed anywhere, and the post gives no source. 'Just gave up' also overstates what was found: a pledge, with no completed payout seen. Reading it as a sign of conviction is the author's opinion.",
+      "sources": [
+        {"handle": "@chosengoof", "url": "https://x.com/chosengoof/status/2138770371222610365"}
+      ]
+    },
+    {
+      "id": "2027-01-01-zec-eu-amlr-delisting-risk",
+      "capturedAt": "2027-01-01T04:05:29Z",
+      "tickers": ["ZEC"],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "@DefiIgnas says ZEC is up 74% in the nine days since his Dec 21 post, which named one unresolved bearish catalyst: possible EU exchange delistings under anti-money-laundering rules starting July 10, 2027. News coverage supports the rule: Article 79 of the EU regulation bars regulated platforms from handling privacy coins, while private ownership is not banned. Most outlets checked give July 10, some July 1. His claim that it also covers coins with optional privacy, such as ZEC, was not checked against the legal text, and no exchange was found to have announced an EU ZEC delisting. The 74% figure was not verified. He was openly tempted to make ZEC his largest holding, so he is not neutral.",
+      "sources": [
+        {"handle": "@DefiIgnas", "url": "https://x.com/DefiIgnas/status/2138662107117920616"},
+        {"handle": "@DefiIgnas", "url": "https://x.com/DefiIgnas/status/2135053032740008149"}
+      ]
+    },
     {
       "id": "2026-12-30-eth-eip8141-pq-accounts",
       "capturedAt": "2026-12-30T16:13:50Z",
