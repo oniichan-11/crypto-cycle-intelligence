@@ -1,9 +1,39 @@
 {
   "listUrl": "https://x.com/i/lists/1720474207320969516",
   "listName": "Crypto Twitter Alpha",
-  "lastCapturedAt": "2026-12-30T14:48:38Z",
-  "lastCheckedAt": "2026-12-30T14:48:38Z",
+  "lastCapturedAt": "2026-12-30T16:13:50Z",
+  "lastCheckedAt": "2026-12-30T16:13:50Z",
   "entries": [
+    {
+      "id": "2026-12-30-eth-eip8141-pq-accounts",
+      "capturedAt": "2026-12-30T16:13:50Z",
+      "tickers": ["ETH"],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "@VitalikButerin (a co-author of the proposal, so not a neutral source) posted a thread on the latest version of EIP-8141 (Frames), the plan for moving Ethereum accounts to quantum-safe signatures. He says it was heavily revised over the past month and now adds a built-in default account using leanSPHINCS signatures, plus an upgrade path for existing wallets. Background checks out: EIP-8141 exists and one report says it was scheduled for the 2027 Hegota upgrade in August, though the EIP page is still reported as a draft. The new default-account design was not confirmed outside his thread, and he gives no ship date in the parts read. Parallel to the ZEC Hinoki quantum entry; any price effect on ETH is inference.",
+      "sources": [
+        {"handle": "@VitalikButerin", "url": "https://x.com/VitalikButerin/status/2138304053960679587"}
+      ]
+    },
+    {
+      "id": "2026-12-30-vvv-venice-burns-growth",
+      "capturedAt": "2026-12-30T16:13:50Z",
+      "tickers": ["VVV"],
+      "theme": "Notable claim — unverified",
+      "summary": "@TheDeFinvestor says $VVV hit new all-time highs this week and that Venice now earns 20x more revenue than at the start of 2026. The attached VeniceStats chart shows buy-and-burn spending, not revenue: by eye, monthly burns went from under $100K in January to about $1.6M in December, which is roughly the same 20x. Burn growth is therefore what the post supports; the revenue multiple is not shown, and coverage found this pass says Venice does not publish monthly financials. Coverage does support record monthly burns, but one source had VVV just short of its high on Dec 24, so the new high was not confirmed. The link from buybacks to price is the author's opinion.",
+      "sources": [
+        {"handle": "@TheDeFinvestor", "url": "https://x.com/TheDeFinvestor/status/2138304762831683876"}
+      ]
+    },
+    {
+      "id": "2026-12-30-metaplanet-btc-card",
+      "capturedAt": "2026-12-30T16:13:50Z",
+      "tickers": ["BTC"],
+      "theme": "Notable claim — unverified",
+      "summary": "@EzMoneyGems (quoting @BitcoinMagazine) says Japan-listed Metaplanet is launching a credit card that pays rewards in BTC, with balances repayable in a yen stablecoin. A search this pass found only related, earlier items: a shareholder card with 1.6% BTC cashback reported in March 2026, and a separate feasibility study with yen-stablecoin issuer JPYC. The stablecoin-repayment card itself was not confirmed, so whether this is a new product or an update to the existing one is open. Calling it 'a real adoption step' is the author's opinion; no card size, date or terms were given in the post.",
+      "sources": [
+        {"handle": "@EzMoneyGems", "url": "https://x.com/EzMoneyGems/status/2138292776970367334"}
+      ]
+    },
     {
       "id": "2026-12-30-tao-exploit-root-cause-recovery",
       "capturedAt": "2026-12-30T14:48:38Z",
