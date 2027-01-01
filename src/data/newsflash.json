@@ -1,9 +1,30 @@
 {
   "listUrl": "https://x.com/i/lists/1720474207320969516",
   "listName": "Crypto Twitter Alpha",
-  "lastCapturedAt": "2027-01-01T04:23:30Z",
-  "lastCheckedAt": "2027-01-01T04:23:30Z",
+  "lastCapturedAt": "2027-01-01T14:08:57Z",
+  "lastCheckedAt": "2027-01-01T14:08:57Z",
   "entries": [
+    {
+      "id": "2027-01-01-relay-bridge-exploit",
+      "capturedAt": "2027-01-01T14:08:57Z",
+      "tickers": [],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "@Xeer flagged a suspected exploit of the cross-chain bridge Relay, and @DefiIgnas says it matters because MetaMask, OpenSea, Jumper and 100+ other integrations use it. News coverage confirms that Relay halted services on all chains on Jan 1 and that Binance Wallet suspended its Relay route. The roughly $10.9M loss is an estimate by on-chain investigator ZachXBT; no confirmation of the amount or the cause from Relay was found. Relay says user funds are not at risk and no approvals need revoking, while Binance reportedly advised users to revoke approvals, so the guidance conflicts. The integration count, and the author's claim that DefiLlama ranks Relay second among bridges, were not checked; his link to Phantom swap errors is a guess. Developing story.",
+      "sources": [
+        {"handle": "@DefiIgnas", "url": "https://x.com/DefiIgnas/status/2138968490052870189"},
+        {"handle": "@Xeer", "url": "https://x.com/Xeer/status/2138915840447943138"}
+      ]
+    },
+    {
+      "id": "2027-01-01-tao-exploit-post-mortem",
+      "capturedAt": "2027-01-01T14:08:57Z",
+      "tickers": ["TAO"],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "Continues the TAO exploit thread. @EzMoneyGems (quoting @Cointelegraph) summarises Bittensor's post-mortem: a RISC Zero library flaw let an attacker forge proofs and move about 229K TAO out of five accounts, with about 70K TAO recovered. News coverage of the report matches, and gives about 159K TAO bridged out and not recovered. This replaces the 91K recovered figure logged on Dec 30, which did not add up, and supports the five-account count logged as unconfirmed earlier today. Coverage also says RISC Zero published a critical advisory and fix on Dec 15 and Bittensor had not upgraded in time. Full compensation in TAO is still a pledge: no completed payout was seen. The post-mortem itself was not read here.",
+      "sources": [
+        {"handle": "@EzMoneyGems", "url": "https://x.com/EzMoneyGems/status/2138953399156830632"}
+      ]
+    },
     {
       "id": "2027-01-01-nsa-post-quantum-ecc-warning",
       "capturedAt": "2027-01-01T04:23:30Z",
