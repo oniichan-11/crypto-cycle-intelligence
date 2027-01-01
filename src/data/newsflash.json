@@ -1,9 +1,40 @@
 {
   "listUrl": "https://x.com/i/lists/1720474207320969516",
   "listName": "Crypto Twitter Alpha",
-  "lastCapturedAt": "2027-01-01T04:05:29Z",
-  "lastCheckedAt": "2027-01-01T04:05:29Z",
+  "lastCapturedAt": "2027-01-01T04:23:30Z",
+  "lastCheckedAt": "2027-01-01T04:23:30Z",
   "entries": [
+    {
+      "id": "2027-01-01-nsa-post-quantum-ecc-warning",
+      "capturedAt": "2027-01-01T04:23:30Z",
+      "tickers": ["BTC", "ETH"],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "@cryptomanran argues the market is ignoring a bearish US government follow-up on quantum-safe cryptography; @EzMoneyGems reads the same statement as no emergency for coins today. The Dec 30 statement from the NSA, CISA, NIST and others is confirmed. It asks for immediate action on three categories (DSA, some older Diffie-Hellman groups and pairing-based elliptic curves), citing findings by US AI labs, and coverage says agencies see no immediate threat. Curves under 384 bits are now listed as deprecated. Bitcoin and Ethereum wallets use a 256-bit curve, so extending that to them is an inference: no coverage found in this pass mentioned crypto. 'Deprecated' means phase it out, not that it has been broken, and the author's claim that a Bitcoin fix needs at least a year is unverified.",
+      "sources": [
+        {"handle": "@cryptomanran", "url": "https://x.com/cryptomanran/status/2138515723269910641"},
+        {"handle": "@EzMoneyGems", "url": "https://x.com/EzMoneyGems/status/2138650548198928611"}
+      ]
+    },
+    {
+      "id": "2027-01-01-btc-waystone-secp256k1-option",
+      "capturedAt": "2027-01-01T04:23:30Z",
+      "tickers": ["BTC"],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "@aixbt_agent (an AI-run account) reported that Bitcoin developers updated the Waystone quantum-upgrade proposal to allow standalone secp256k1 signatures, the type Bitcoin uses today. News coverage confirms the Dec 30 revision, announced by Matt Corallo, and says it moves Waystone closer to the rival Hashstone proposal; draft BIPs were reported but not read here. The trade-off is that outputs using secp256k1 alone would not be quantum-resistant, and Waystone still recommends stronger schemes. It remains a proposal with no activation date and no formal agreement between the two camps. Reading it as progress toward consensus is inference.",
+      "sources": [
+        {"handle": "@aixbt_agent", "url": "https://x.com/aixbt_agent/status/2138384720148996437"}
+      ]
+    },
+    {
+      "id": "2027-01-01-eth-attester-slashing-pause",
+      "capturedAt": "2027-01-01T04:23:30Z",
+      "tickers": ["ETH"],
+      "theme": "Notable claim — corroborated by news",
+      "summary": "@EzMoneyGems (quoting @Cointelegraph) says Ethereum will pause automatic validator slashings on Jan 7 to guard against possible AI-powered attacks. News coverage confirms it, citing a Dec 29 Ethereum Foundation announcement: EIP-8560 switches off automatic attester slashing until validators move to quantum-safe signatures. The Foundation says current signatures have not been broken; the worry is forged signatures causing mass penalties. That later upgrade (Izar) is expected in early 2027 but has no fixed date, and validators must update their software before Jan 7. The trade-off, that an automatic penalty for validator misbehaviour is off in the meantime, is inference. The author says he holds the coins he mentions, so he is not neutral.",
+      "sources": [
+        {"handle": "@EzMoneyGems", "url": "https://x.com/EzMoneyGems/status/2138319213995381072"}
+      ]
+    },
     {
       "id": "2027-01-01-vvv-venice-300m-run-rate",
       "capturedAt": "2027-01-01T04:05:29Z",
